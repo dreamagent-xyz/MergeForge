@@ -175,7 +175,7 @@ sudo apt-get install -y python3.11 python3.11-venv python3-pip git \
 sudo npm install -g yarn
 
 # Clone
-git clone https://github.com/vikrant-project/MergeForge.git
+git clone https://github.com/dreamagent-xyz/MergeForge.git
 cd MergeForge
 
 # Backend
@@ -208,7 +208,7 @@ Open `http://localhost:7070` 🎉
 brew install python@3.11 node yarn mongodb-community cmake git
 brew services start mongodb-community
 
-git clone https://github.com/vikrant-project/MergeForge.git
+git clone https://github.com/dreamagent-xyz/MergeForge.git
 cd MergeForge
 
 python3.11 -m venv venv && source venv/bin/activate
@@ -253,7 +253,7 @@ sudo pacman -Syu --needed python python-pip nodejs yarn \
                           mongodb-bin cmake base-devel git
 sudo systemctl enable --now mongodb
 
-git clone https://github.com/vikrant-project/MergeForge.git
+git clone https://github.com/dreamagent-xyz/MergeForge.git
 cd MergeForge
 
 python -m venv venv && source venv/bin/activate
@@ -269,7 +269,7 @@ cp backend/.env.example backend/.env
 ### Docker
 
 ```bash
-git clone https://github.com/vikrant-project/MergeForge.git
+git clone https://github.com/dreamagent-xyz/MergeForge.git
 cd MergeForge
 docker compose up -d
 ```
@@ -423,7 +423,7 @@ PRs welcome. Before submitting:
 
 Built with 🔥 for the open-weight model community.
 
-If MergeForge helped you ship a banger, [drop a star ⭐](https://github.com/vikrant-project/MergeForge)
+If MergeForge helped you ship a banger, [drop a star ⭐](https://github.com/dreamagent-xyz/MergeForge)
 
 </div>
 
